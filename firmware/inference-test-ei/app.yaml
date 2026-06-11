@@ -1,0 +1,6 @@
+name: Webcam test
+icon: 📽️
+description: Shows how to feed webcam images to a simple web page
+
+bricks:
+  - arduino:web_ui
